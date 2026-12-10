@@ -1,4 +1,4 @@
-# Digital Content Billing & Subscription Platform
+# Digital Content Billing and Subscription Platform
 
 # Architecture Discovery
 
@@ -20,46 +20,46 @@
 14. Final Architecture
 
 ## Progress
+Numbers in brackets are topic numbers used in `state.md`.
 
 ### ✅ Completed
 
-- Business Domain
-- Service Boundaries
-- Plan Ownership
-- Subscription Ownership
-- Billing Ownership
-- Payment Ownership
-- Notification Ownership
-- Database per Service
-- Saga Orchestration
-- Payment UNKNOWN
-- Command vs Event
-- Communication Model
-- API Gateway
+- Business Domain (1-8)
+- Service Boundaries (1-8)
+- Plan Ownership (1-8)
+- Subscription Ownership (1-8)
+- Billing Ownership (1-8)
+- Payment Ownership (1-8)
+- Notification Ownership (1-8)
+- Database per Service (1-8)
+- Saga Orchestration (9-11)
+- Payment UNKNOWN (9-11)
+- Command vs Event (13-14)
+- Communication Model (13-14)
+- API Gateway (15)
+- API Contracts (17)
+- Kafka Architecture (18; schema evolution details still open)
+- Transactional Outbox (19)
+- Detailed Idempotency (12, 20)
 
 ### 🔄 In Progress
 
-- Security Architecture
-- Saga Compensation
-- Detailed Idempotency
+- Retry Strategy (21)
+- Security Architecture (16, partially decided)
 
 ### ⏳ To Do
 
-- API Contracts
-- Kafka Architecture
-- Transactional Outbox
-- Retry Strategy
-- Resilience Patterns
-- Saga Failure/Compensation
-- Eventual Consistency
-- Concurrency
-- Observability
-- Failure Boundaries
-- Scaling Boundaries
-- Database Design
-- Deployment Architecture
-- CI/CD
-- Final Architecture Documentation
+- Resilience Patterns (22)
+- Saga Failure/Compensation, final state machine (23)
+- Eventual Consistency (24)
+- Concurrency (25)
+- Observability (26)
+- Failure Boundaries (27)
+- Scaling Boundaries (28)
+- Database Design (29)
+- Deployment Architecture (30)
+- CI/CD (31)
+- Final Architecture Documentation (32)
 
 ---
 
